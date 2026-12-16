@@ -75,7 +75,7 @@
   <circle cx="624" cy="112" r="11" fill="#0d0b14" stroke="#a855f7" stroke-width="2"/>
   <text x="624" y="82" text-anchor="middle" class="n">05</text>
   <text x="624" y="148" text-anchor="middle" class="nm">Deep Learning</text>
-  <text x="624" y="166" text-anchor="middle" class="s">Keras · TensorFlow</text>
+  <text x="624" y="166" text-anchor="middle" class="s">Keras · redes neurais</text>
   <text x="624" y="188" text-anchor="middle" class="s">[ próximo ]</text>
 
   <!-- 06 -->

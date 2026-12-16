@@ -4,7 +4,7 @@
 
 ### Desenvolvedor Backend em treinamento para ML / AI Engineer
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=900&color=C084FC&center=true&vCenter=true&width=760&height=50&lines=%3E+find+%2F+machine-learning;Treinando+Nen%3A+scikit-learn+%2B+NumPy;Pr%C3%B3ximo+n%C3%ADvel%3A+Keras+%2F+TensorFlow;Python+%7C+FastAPI+%7C+SQL;Backend+hoje%2C+IA+amanh%C3%A3" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=900&color=C084FC&center=true&vCenter=true&width=760&height=50&lines=%3E+find+%2F+machine-learning;Treinando+Nen%3A+scikit-learn+%2B+NumPy;Pr%C3%B3ximo+n%C3%ADvel%3A+Keras+%2B+deep+learning;Python+%7C+FastAPI+%7C+SQL;Backend+hoje%2C+IA+amanh%C3%A3" alt="Typing SVG" />
 
 <br>
 
@@ -26,34 +26,13 @@
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" colspan="4">
-      <h3>⚡ Dados & Machine Learning <sub><sup>// modo treino ativado</sup></sub></h3>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="58" title="scikit-learn"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="58" title="NumPy"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="58" title="Pandas"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" height="58" title="Keras"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height="58" title="TensorFlow"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="58" title="Matplotlib"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="58" title="Jupyter"/>
-      <br><br>
-      <img src="https://img.shields.io/badge/scikit--learn-0d0b14?style=for-the-badge&logo=scikitlearn&logoColor=F0ABFC"/>
-      <img src="https://img.shields.io/badge/NumPy-0d0b14?style=for-the-badge&logo=numpy&logoColor=F0ABFC"/>
-      <img src="https://img.shields.io/badge/Pandas-0d0b14?style=for-the-badge&logo=pandas&logoColor=F0ABFC"/>
-      <img src="https://img.shields.io/badge/Keras-0d0b14?style=for-the-badge&logo=keras&logoColor=F0ABFC"/>
-      <img src="https://img.shields.io/badge/TensorFlow-0d0b14?style=for-the-badge&logo=tensorflow&logoColor=F0ABFC"/>
-      <img src="https://img.shields.io/badge/Jupyter-0d0b14?style=for-the-badge&logo=jupyter&logoColor=F0ABFC"/>
-      <br>
-      <sub><code>dominando</code> Pandas · NumPy &nbsp;│&nbsp; <code>treinando</code> scikit-learn &nbsp;│&nbsp; <code>próxima fase</code> Keras · TensorFlow</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="25%">
+    <td align="center" valign="top" width="20%">
       <h4>☾ Linguagem principal</h4>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="52" title="Python"/>
       <br><br>
-      <img src="https://img.shields.io/badge/Python-0d0b14?style=for-the-badge&logo=python&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/Python-0d0b14?style=for-the-badge&logo=python&logoColor=C084FC"/><br>
     </td>
-    <td align="center" valign="top" width="25%">
+    <td align="center" valign="top" width="20%">
       <h4>☽ Backend</h4>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="40" title="FastAPI"/>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40" title="Docker"/>
@@ -64,9 +43,9 @@
       <img src="https://img.shields.io/badge/SQLAlchemy-0d0b14?style=for-the-badge&logo=sqlalchemy&logoColor=C084FC"/><br>
       <img src="https://img.shields.io/badge/REST_API-0d0b14?style=for-the-badge&logo=openapiinitiative&logoColor=C084FC"/><br>
       <img src="https://img.shields.io/badge/Pytest-0d0b14?style=for-the-badge&logo=pytest&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/Docker-0d0b14?style=for-the-badge&logo=docker&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/Docker-0d0b14?style=for-the-badge&logo=docker&logoColor=C084FC"/><br>
     </td>
-    <td align="center" valign="top" width="25%">
+    <td align="center" valign="top" width="20%">
       <h4>☾ Banco de dados</h4>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="40" title="MySQL"/>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="40" title="PostgreSQL"/>
@@ -77,18 +56,31 @@
       <img src="https://img.shields.io/badge/MySQL-0d0b14?style=for-the-badge&logo=mysql&logoColor=C084FC"/><br>
       <img src="https://img.shields.io/badge/PostgreSQL-0d0b14?style=for-the-badge&logo=postgresql&logoColor=C084FC"/><br>
       <img src="https://img.shields.io/badge/SQLite-0d0b14?style=for-the-badge&logo=sqlite&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/Supabase-0d0b14?style=for-the-badge&logo=supabase&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/Supabase-0d0b14?style=for-the-badge&logo=supabase&logoColor=C084FC"/><br>
     </td>
-    <td align="center" valign="top" width="25%">
-      <h4>☽ Automação</h4>
+    <td align="center" valign="top" width="20%">
+      <h4>☽ Dados & ML</h4>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="40" title="scikit-learn"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="40" title="NumPy"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="40" title="Pandas"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" height="40" title="Keras"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="40" title="Matplotlib"/>
+      <br><br>
+      <img src="https://img.shields.io/badge/scikit--learn-0d0b14?style=for-the-badge&logo=scikitlearn&logoColor=F0ABFC"/><br>
+      <img src="https://img.shields.io/badge/NumPy-0d0b14?style=for-the-badge&logo=numpy&logoColor=F0ABFC"/><br>
+      <img src="https://img.shields.io/badge/Pandas-0d0b14?style=for-the-badge&logo=pandas&logoColor=F0ABFC"/><br>
+      <img src="https://img.shields.io/badge/Keras-0d0b14?style=for-the-badge&logo=keras&logoColor=F0ABFC"/><br>
+      <img src="https://img.shields.io/badge/Matplotlib-0d0b14?style=for-the-badge&logo=python&logoColor=F0ABFC"/><br>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <h4>☾ Automação</h4>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" height="40" title="Playwright"/>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40" title="Linux"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="40" title="VS Code"/>
       <br><br>
       <img src="https://img.shields.io/badge/Playwright-0d0b14?style=for-the-badge&logo=googlechrome&logoColor=C084FC"/><br>
       <img src="https://img.shields.io/badge/n8n-0d0b14?style=for-the-badge&logo=n8n&logoColor=C084FC"/><br>
       <img src="https://img.shields.io/badge/Alembic-0d0b14?style=for-the-badge&logo=python&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/Poetry-0d0b14?style=for-the-badge&logo=poetry&logoColor=C084FC"/>
+      <img src="https://img.shields.io/badge/Poetry-0d0b14?style=for-the-badge&logo=poetry&logoColor=C084FC"/><br>
     </td>
   </tr>
 </table>
