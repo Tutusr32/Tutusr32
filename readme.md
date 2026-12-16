@@ -1,10 +1,5 @@
 <div align="center">
 
-<!-- GIF do Gon (HxH) em formato banner -->
-<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZG81cW1weTJtY2ZtMjhid2JkOW9haWw1ODdpamhmcjZmdHI1MDNvcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7CyKZcnfypqOLI9liT/giphy.gif" width="100%" height="280px" alt="Gon Freecss andando" style="border-radius: 10px; object-fit: cover; object-position: center;"/>
-
-<br><br>
-
 # ☾ Arthur Rezende ☽
 
 ### Desenvolvedor Backend em treinamento para ML / AI Engineer
