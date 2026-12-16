@@ -129,28 +129,11 @@
 
 <img src="https://streak-stats.demolab.com?user=Tutusr32&background=0D0B14&border=2E1A47&ring=A855F7&fire=E879F9&currStreakNum=F5F3FF&sideNums=F5F3FF&currStreakLabel=C084FC&sideLabels=C084FC&dates=8B7FA8&stroke=2E1A47&locale=pt_BR" width="100%" alt="Sequência de commits"/>
 
-</div>
-
-<br>
-
 ## ☽ Sobre mim
 
-```text
-❯ cat sobre-mim.txt
-```
+<img src="./assets/sobre-mim.svg" width="100%" alt="Sobre mim: backend, dados e machine learning"/>
 
-Sou desenvolvedor brasileiro focado em **Backend, Dados e Machine Learning**.
-
-Comecei com Python e fui avançando para desenvolvimento de APIs, bancos de dados, análise de dados e Machine Learning.
-
-Hoje estou construindo minha base em **engenharia de software + dados + IA**, buscando entender o que estou fazendo e não apenas fazer funcionar.
-
-```text
-❯ echo $PROXIMO_PASSO
-  levar modelos de ML pra produção servidos por APIs em FastAPI
-```
-
-<div align="center">
+<br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0b14,50:4c1d95,100:a855f7&height=130&section=footer&text=um%20hunter%20nunca%20para%20de%20procurar&fontSize=20&fontColor=F0ABFC&fontAlignY=72" width="100%"/>
 

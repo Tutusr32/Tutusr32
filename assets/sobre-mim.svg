@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+    .t { fill: #e9e3ff; font-size: 14px; }
+    .b { fill: #f0abfc; font-weight: 700; }
+    .k { fill: #c084fc; font-size: 14px; font-weight: 700; }
+    .m { fill: #8b7fa8; font-size: 13px; }
+    .p { fill: #f0abfc; font-size: 14px; font-weight: 700; }
+    .ln { opacity: 0; animation: in .4s ease forwards; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .shadow { animation: breathe 4s ease-in-out infinite; }
+    @keyframes breathe { 0%,100% { opacity: .45; } 50% { opacity: .85; } }
+  </style>
+
+  <rect x="18" y="18" width="814" height="274" rx="10" fill="#7c3aed" class="shadow" filter="url(#glow)"/>
+  <rect x="8" y="8" width="814" height="274" rx="10" fill="#0d0b14" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="8" y="8" width="814" height="34" rx="10" fill="#15111f"/>
+  <rect x="8" y="30" width="814" height="12" fill="#15111f"/>
+  <circle cx="30" cy="25" r="6" fill="#e879f9"/>
+  <circle cx="50" cy="25" r="6" fill="#a855f7"/>
+  <circle cx="70" cy="25" r="6" fill="#4c1d95"/>
+  <text x="415" y="30" text-anchor="middle" class="m">Tutusr32@hunter: ~/sobre-mim</text>
+
+  <text x="30" y="74" class="ln" style="animation-delay:.1s" xml:space="preserve"><tspan class="p">❯</tspan><tspan class="k"> ~ </tspan><tspan class="t">cat sobre-mim.txt</tspan></text>
+
+  <text x="30" y="106" class="t ln" style="animation-delay:.4s">Sou desenvolvedor brasileiro focado em <tspan class="b">Backend, Dados e Machine Learning</tspan>.</text>
+  <text x="30" y="130" class="t ln" style="animation-delay:.6s">Comecei com Python e fui avançando para APIs, bancos de dados,</text>
+  <text x="30" y="150" class="t ln" style="animation-delay:.7s">análise de dados e Machine Learning.</text>
+  <text x="30" y="174" class="t ln" style="animation-delay:.9s">Hoje construo minha base em <tspan class="b">engenharia de software + dados + IA</tspan>,</text>
+  <text x="30" y="194" class="t ln" style="animation-delay:1s">buscando entender o que estou fazendo, e não só fazer funcionar.</text>
+
+  <text x="30" y="232" class="ln" style="animation-delay:1.3s" xml:space="preserve"><tspan class="p">❯</tspan><tspan class="k"> ~ </tspan><tspan class="t">echo $PROXIMO_PASSO</tspan></text>
+  <text x="30" y="256" class="ln" style="animation-delay:1.6s" xml:space="preserve"><tspan fill="#c084fc" font-size="14">levar modelos de ML pra produção, servidos por APIs em FastAPI</tspan> <tspan class="cur" fill="#f0abfc" font-size="14">█</tspan></text>
+</svg>
