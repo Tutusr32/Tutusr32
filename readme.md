@@ -24,66 +24,7 @@
 
 ## ☽ Tech Arsenal
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" valign="top" width="20%">
-      <h4>☾ Linguagem principal</h4>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="52" title="Python"/>
-      <br><br>
-      <img src="https://img.shields.io/badge/Python-0d0b14?style=for-the-badge&logo=python&logoColor=C084FC"/><br>
-    </td>
-    <td align="center" valign="top" width="20%">
-      <h4>☽ Backend</h4>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="40" title="FastAPI"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40" title="Docker"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" height="40" title="Pytest"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" title="Git"/>
-      <br><br>
-      <img src="https://img.shields.io/badge/FastAPI-0d0b14?style=for-the-badge&logo=fastapi&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/SQLAlchemy-0d0b14?style=for-the-badge&logo=sqlalchemy&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/REST_API-0d0b14?style=for-the-badge&logo=openapiinitiative&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/Pytest-0d0b14?style=for-the-badge&logo=pytest&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/Docker-0d0b14?style=for-the-badge&logo=docker&logoColor=C084FC"/><br>
-    </td>
-    <td align="center" valign="top" width="20%">
-      <h4>☾ Banco de dados</h4>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="40" title="MySQL"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="40" title="PostgreSQL"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="40" title="SQLite"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" height="40" title="Supabase"/>
-      <br><br>
-      <img src="https://img.shields.io/badge/SQL-0d0b14?style=for-the-badge&logo=databricks&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/MySQL-0d0b14?style=for-the-badge&logo=mysql&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/PostgreSQL-0d0b14?style=for-the-badge&logo=postgresql&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/SQLite-0d0b14?style=for-the-badge&logo=sqlite&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/Supabase-0d0b14?style=for-the-badge&logo=supabase&logoColor=C084FC"/><br>
-    </td>
-    <td align="center" valign="top" width="20%">
-      <h4>☽ Dados & ML</h4>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="40" title="scikit-learn"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="40" title="NumPy"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="40" title="Pandas"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" height="40" title="Keras"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="40" title="Matplotlib"/>
-      <br><br>
-      <img src="https://img.shields.io/badge/scikit--learn-0d0b14?style=for-the-badge&logo=scikitlearn&logoColor=F0ABFC"/><br>
-      <img src="https://img.shields.io/badge/NumPy-0d0b14?style=for-the-badge&logo=numpy&logoColor=F0ABFC"/><br>
-      <img src="https://img.shields.io/badge/Pandas-0d0b14?style=for-the-badge&logo=pandas&logoColor=F0ABFC"/><br>
-      <img src="https://img.shields.io/badge/Keras-0d0b14?style=for-the-badge&logo=keras&logoColor=F0ABFC"/><br>
-      <img src="https://img.shields.io/badge/Matplotlib-0d0b14?style=for-the-badge&logo=python&logoColor=F0ABFC"/><br>
-    </td>
-    <td align="center" valign="top" width="20%">
-      <h4>☾ Automação</h4>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" height="40" title="Playwright"/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40" title="Linux"/>
-      <br><br>
-      <img src="https://img.shields.io/badge/Playwright-0d0b14?style=for-the-badge&logo=googlechrome&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/n8n-0d0b14?style=for-the-badge&logo=n8n&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/Alembic-0d0b14?style=for-the-badge&logo=python&logoColor=C084FC"/><br>
-      <img src="https://img.shields.io/badge/Poetry-0d0b14?style=for-the-badge&logo=poetry&logoColor=C084FC"/><br>
-    </td>
-  </tr>
-</table>
+<img src="./assets/arsenal.svg" width="100%" alt="Tech Arsenal: Python, Backend, Banco de dados, Dados e ML, Automação"/>
 
 <br>
 
