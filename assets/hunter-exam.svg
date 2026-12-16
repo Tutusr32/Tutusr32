@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+    .hd { fill: #f0abfc; font-size: 13px; font-weight: 700; letter-spacing: 3px; }
+    .n  { fill: #8b7fa8; font-size: 11px; }
+    .nm { fill: #e9e3ff; font-size: 13px; font-weight: 700; }
+    .s  { fill: #8b7fa8; font-size: 10.5px; }
+    .ok { fill: #c084fc; font-size: 10.5px; font-weight: 700; }
+    .go { fill: #f0abfc; font-size: 10.5px; font-weight: 700; }
+    .prog { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: fillx 2s ease-out .3s forwards; }
+    @keyframes fillx { to { transform: scaleX(1); } }
+    .dash { stroke-dasharray: 3 7; animation: run 1.4s linear infinite; }
+    @keyframes run { to { stroke-dashoffset: -20; } }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.8s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.7); opacity: .15; } }
+  </style>
+
+  <rect x="8" y="8" width="824" height="234" rx="10" fill="#0d0b14" stroke="url(#edge)" stroke-width="1.5"/>
+  <text x="32" y="42" class="hd">HUNTER EXAM // ROTA ATÉ AI ENGINEER</text>
+  <text x="808" y="42" text-anchor="end" class="n">fase atual: 04 / 06</text>
+
+  <!-- trilha -->
+  <line x1="80" y1="112" x2="760" y2="112" stroke="#2e1a47" stroke-width="4"/>
+  <rect x="80" y="110" width="408" height="4" fill="url(#track)" class="prog" filter="url(#glow)"/>
+  <line x1="488" y1="112" x2="760" y2="112" stroke="#a855f7" stroke-width="2" class="dash"/>
+
+  <!-- 01 -->
+  <circle cx="80" cy="112" r="11" fill="#7c3aed"/>
+  <text x="80" y="116" text-anchor="middle" fill="#0d0b14" font-size="11" font-weight="700">✓</text>
+  <text x="80" y="82" text-anchor="middle" class="n">01</text>
+  <text x="80" y="148" text-anchor="middle" class="nm">Python</text>
+  <text x="80" y="166" text-anchor="middle" class="s">base de tudo</text>
+  <text x="80" y="188" text-anchor="middle" class="ok">[ aprovado ]</text>
+
+  <!-- 02 -->
+  <circle cx="216" cy="112" r="11" fill="#8b5cf6"/>
+  <text x="216" y="116" text-anchor="middle" fill="#0d0b14" font-size="11" font-weight="700">✓</text>
+  <text x="216" y="82" text-anchor="middle" class="n">02</text>
+  <text x="216" y="148" text-anchor="middle" class="nm">Backend</text>
+  <text x="216" y="166" text-anchor="middle" class="s">FastAPI · SQL</text>
+  <text x="216" y="188" text-anchor="middle" class="ok">[ aprovado ]</text>
+
+  <!-- 03 -->
+  <circle cx="352" cy="112" r="11" fill="#a855f7"/>
+  <text x="352" y="116" text-anchor="middle" fill="#0d0b14" font-size="11" font-weight="700">✓</text>
+  <text x="352" y="82" text-anchor="middle" class="n">03</text>
+  <text x="352" y="148" text-anchor="middle" class="nm">Dados</text>
+  <text x="352" y="166" text-anchor="middle" class="s">Pandas · NumPy</text>
+  <text x="352" y="188" text-anchor="middle" class="ok">[ aprovado ]</text>
+
+  <!-- 04 (atual) -->
+  <circle cx="488" cy="112" r="13" fill="#f0abfc" class="pulse"/>
+  <circle cx="488" cy="112" r="13" fill="#e879f9" filter="url(#glow)"/>
+  <text x="488" y="116" text-anchor="middle" fill="#0d0b14" font-size="11" font-weight="700">▶</text>
+  <text x="488" y="82" text-anchor="middle" class="n">04</text>
+  <text x="488" y="148" text-anchor="middle" class="nm" style="fill:#f0abfc">ML clássico</text>
+  <text x="488" y="166" text-anchor="middle" class="s">scikit-learn</text>
+  <text x="488" y="188" text-anchor="middle" class="go">[ em treino ]</text>
+
+  <!-- 05 -->
+  <circle cx="624" cy="112" r="11" fill="#0d0b14" stroke="#a855f7" stroke-width="2"/>
+  <text x="624" y="82" text-anchor="middle" class="n">05</text>
+  <text x="624" y="148" text-anchor="middle" class="nm">Deep Learning</text>
+  <text x="624" y="166" text-anchor="middle" class="s">Keras · TensorFlow</text>
+  <text x="624" y="188" text-anchor="middle" class="s">[ próximo ]</text>
+
+  <!-- 06 -->
+  <circle cx="760" cy="112" r="11" fill="#0d0b14" stroke="#4c1d95" stroke-width="2"/>
+  <text x="760" y="82" text-anchor="middle" class="n">06</text>
+  <text x="760" y="148" text-anchor="middle" class="nm">AI Engineer</text>
+  <text x="760" y="166" text-anchor="middle" class="s">modelo em produção</text>
+  <text x="760" y="188" text-anchor="middle" class="s">[ ??? ]</text>
+
+  <text x="420" y="224" text-anchor="middle" class="n">backend hoje, IA amanhã · servir modelos com FastAPI é o ponto de encontro</text>
+</svg>

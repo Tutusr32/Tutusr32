@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340">
+  <defs>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c084fc"/>
+      <stop offset="0.55" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+    .t  { fill: #e9e3ff; font-size: 14px; }
+    .k  { fill: #c084fc; font-size: 14px; font-weight: 700; }
+    .m  { fill: #8b7fa8; font-size: 14px; }
+    .p  { fill: #f0abfc; font-size: 14px; font-weight: 700; }
+    .h  { fill: #f0abfc; font-size: 15px; font-weight: 700; }
+    .art { fill: url(#art); font-size: 15px; }
+    .ln { opacity: 0; animation: in .35s ease forwards; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .aura { animation: aura 3.2s ease-in-out infinite; }
+    @keyframes aura { 0%,100% { opacity: .35; } 50% { opacity: .9; } }
+  </style>
+
+  <!-- sombra deslocada estilo startpage -->
+  <rect x="18" y="18" width="814" height="314" rx="10" fill="#7c3aed" opacity=".55" filter="url(#glow)"/>
+  <rect x="8" y="8" width="814" height="314" rx="10" fill="#0d0b14" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <!-- barra de título -->
+  <rect x="8" y="8" width="814" height="34" rx="10" fill="#15111f"/>
+  <rect x="8" y="30" width="814" height="12" fill="#15111f"/>
+  <circle cx="30" cy="25" r="6" fill="#e879f9"/>
+  <circle cx="50" cy="25" r="6" fill="#a855f7"/>
+  <circle cx="70" cy="25" r="6" fill="#4c1d95"/>
+  <text x="415" y="30" text-anchor="middle" class="m" style="font-size:13px">Tutusr32@hunter: ~</text>
+  <text x="800" y="30" text-anchor="end" class="m" style="font-size:12px">zsh</text>
+
+  <!-- prompt -->
+  <text x="28" y="72" xml:space="preserve"><tspan class="p">❯</tspan><tspan class="k"> ~ </tspan><tspan class="t">neofetch --hunter</tspan></text>
+
+  <!-- arte ASCII -->
+  <g class="aura" filter="url(#glow)">
+    <text xml:space="preserve" class="art">
+      <tspan x="30" y="112"> ▄████▄   ▄██████▄  ▄██████▄ </tspan>
+      <tspan x="30" y="132">██▀  ▀██  ▀▀    ██  ▀▀    ██ </tspan>
+      <tspan x="30" y="152">██▄▄▄▄██    ▄▄▄▄█▀    ▄▄▄██▀ </tspan>
+      <tspan x="30" y="172">██▀▀▀▀██    ▀▀▀▀█▄  ▄██▀▀    </tspan>
+      <tspan x="30" y="192">██    ██  ▄▄▄▄▄▄█▀  ██▄▄▄▄▄▄ </tspan>
+      <tspan x="30" y="212">▀▀    ▀▀  ▀▀▀▀▀▀▀   ▀▀▀▀▀▀▀▀ </tspan>
+    </text>
+  </g>
+  <text x="44" y="250" class="m" style="font-size:12px" xml:space="preserve">[ hunter em treinamento ]</text>
+  <text x="44" y="272" class="m" style="font-size:12px" xml:space="preserve">aura: <tspan fill="#c084fc">██████████</tspan><tspan fill="#2e1a47">███</tspan> 78%</text>
+
+  <!-- informações -->
+  <g transform="translate(330,0)">
+    <text x="0" y="104" class="ln" style="animation-delay:.2s" xml:space="preserve"><tspan class="h">Tutusr32</tspan><tspan class="m">@</tspan><tspan class="h">hunter</tspan></text>
+    <text x="0" y="122" class="m ln" style="animation-delay:.3s">────────────────────────────────</text>
+    <text x="0" y="144" class="ln" style="animation-delay:.45s" xml:space="preserve"><tspan class="k">Nome   </tspan><tspan class="t"> Arthur Rezende</tspan></text>
+    <text x="0" y="166" class="ln" style="animation-delay:.6s" xml:space="preserve"><tspan class="k">Classe </tspan><tspan class="t"> Backend Dev  ➜  ML / AI Engineer</tspan></text>
+    <text x="0" y="188" class="ln" style="animation-delay:.75s" xml:space="preserve"><tspan class="k">Nen    </tspan><tspan class="t"> Especialista · linguagem: Python</tspan></text>
+    <text x="0" y="210" class="ln" style="animation-delay:.9s" xml:space="preserve"><tspan class="k">Base   </tspan><tspan class="t"> FastAPI · SQLAlchemy · SQL · Docker</tspan></text>
+    <text x="0" y="232" class="ln" style="animation-delay:1.05s" xml:space="preserve"><tspan class="k">Treino </tspan><tspan class="t"> scikit-learn · NumPy · Pandas</tspan></text>
+    <text x="0" y="254" class="ln" style="animation-delay:1.2s" xml:space="preserve"><tspan class="k">Próximo</tspan><tspan class="t"> Keras · TensorFlow · deep learning</tspan></text>
+    <text x="0" y="276" class="ln" style="animation-delay:1.35s" xml:space="preserve"><tspan class="k">Lema   </tspan><tspan class="t"> entender, não só fazer funcionar</tspan></text>
+    <g class="ln" style="animation-delay:1.55s">
+      <rect x="0"   y="290" width="28" height="14" fill="#0d0b14" stroke="#2e1a47"/>
+      <rect x="30"  y="290" width="28" height="14" fill="#2e1a47"/>
+      <rect x="60"  y="290" width="28" height="14" fill="#4c1d95"/>
+      <rect x="90"  y="290" width="28" height="14" fill="#7c3aed"/>
+      <rect x="120" y="290" width="28" height="14" fill="#a855f7"/>
+      <rect x="150" y="290" width="28" height="14" fill="#c084fc"/>
+      <rect x="180" y="290" width="28" height="14" fill="#e879f9"/>
+      <rect x="210" y="290" width="28" height="14" fill="#f0abfc"/>
+      <rect x="240" y="290" width="28" height="14" fill="#e9e3ff"/>
+    </g>
+  </g>
+  <rect x="606" y="289" width="9" height="16" fill="#f0abfc" class="cur"/>
+</svg>
